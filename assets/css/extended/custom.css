@@ -9,6 +9,11 @@
     --main-width: 760px;
 }
 
+/* 页头与正文之间一条细线，避免亮色下融为一体 */
+.header {
+    border-bottom: 1px solid var(--border);
+}
+
 /* ---------- 2. 首页个人信息区 ---------- */
 .home-info {
     min-height: auto;
@@ -21,14 +26,19 @@
     height: 88px;
     border-radius: 50%;
     display: block;
-    margin: 0 0 6px;
+    margin: 0;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.14);
+}
+
+.home-avatar {
+    margin: 0;
+    line-height: 0;
 }
 
 .home-info .entry-header h1 {
     font-size: 31px;
     letter-spacing: 0.5px;
-    margin-top: 18px;
+    margin-top: 14px;
 }
 
 .home-info .entry-content {
@@ -58,6 +68,8 @@
 
 /* ---------- 3. 文章列表卡片 ---------- */
 .post-entry {
+    margin-bottom: 18px;
+    padding: 22px 24px;
     transition: transform 0.16s ease, box-shadow 0.16s ease;
 }
 
@@ -162,6 +174,7 @@
 
 /* 表格：中文场景下加宽内距、表头分隔 */
 .post-content table {
+    display: table;
     width: 100%;
     border-collapse: collapse;
     font-size: 14.5px;

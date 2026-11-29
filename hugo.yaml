@@ -19,6 +19,10 @@ buildExpired: false
 # 文章正文默认进 posts 目录
 mainSections: ["posts"]
 
+# 只保留 tag 一种分类，去掉没用的 categories
+taxonomies:
+  tag: tags
+
 pagination:
   pagerSize: 10
 
@@ -43,53 +47,42 @@ params:
   ShowWordCount: true
   ShowToc: true
   TocOpen: false
-  ShowBreadCrumbs: true
+  ShowBreadCrumbs: false
   ShowCodeCopyButtons: true
   ShowPostNavLinks: true
   ShowShareButtons: false
 
   # RSS
-  ShowRssButtonInSectionTermList: true
+  ShowRssButtonInSectionTermList: false
   ShowFullTextinRSS: true
 
-  # 归档页
-  ShowAllPagesInArchive: true
-  ShowPageNums: true
+  # 页脚：只留一个「关于」入口，不占顶部导航
+  footer:
+    hideCopyright: false
+    text: "[关于](/about/)"
 
   assets:
     disableHLJS: true
     disableFingerprinting: false
     theme_color: "#2f3540"
 
-  # 首页：头像 + 自我介绍（homeInfoParams 渲染在文章列表之上）
+  # 首页：头像 + 自我介绍（模板在 layouts/_partials/home_info.html）
   homeInfoParams:
     Title: "你好，我是月影"
+    imageUrl: "/avatar.svg"
     Content: |
-      <img class="hero-avatar" src="/avatar.svg" alt="月影" width="88" height="88">
-
       AI 应用开发工程师。这里记录 RAG、Agent、NL2SQL 落地时踩过的坑，以及那些当时想通了、值得写下来的设计决策。
 
   socialIcons: []
 
 # ---------------- 导航 ----------------
+# 只留一个入口，和杨卓的站点一致：分类信息不用占导航位
 menu:
   main:
     - identifier: posts
-      name: 文章
+      name: 全部文章
       url: /posts/
       weight: 10
-    - identifier: archives
-      name: 归档
-      url: /archives/
-      weight: 20
-    - identifier: tags
-      name: 标签
-      url: /tags/
-      weight: 30
-    - identifier: about
-      name: 关于
-      url: /about/
-      weight: 40
 
 # ---------------- 渲染 ----------------
 markup:
