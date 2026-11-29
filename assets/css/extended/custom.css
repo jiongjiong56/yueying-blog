@@ -21,16 +21,22 @@
     --band-link: #f0c14e;
 }
 
+/* 暗色下不用深蓝：换成比正文更深一档的近黑，靠明度差分层，保持中性不抢色 */
 [data-theme="dark"] {
-    --band-bg: #14283b;
-    --band-name: #f4f7fa;
-    --band-tagline: #95a8ba;
+    --band-bg: #101114;
+    --band-name: #f4f4f5;
+    --band-tagline: #909398;
     --band-link: #d4b163;
 }
 
 .band {
     background: var(--band-bg);
     color: var(--band-tagline);
+}
+
+/* 暗色下页头与正文的明度差很小，补一条极细的分界线把两者分开 */
+[data-theme="dark"] .band {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
 }
 
 .band-in {
