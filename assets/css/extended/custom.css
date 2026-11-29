@@ -6,64 +6,113 @@
 
 /* ---------- 1. 版心宽度 ---------- */
 :root {
-    --main-width: 760px;
+    /* 正文 760 + 间距 22 + 侧栏 280，所有页面统一这个宽度 */
+    --main-width: 1062px;
+    --nav-width: 1062px;
+    /* 页头刊头的实际高度，用于撑起整页最小高度 */
+    --header-height: 158px;
 }
 
-/* 页头与正文之间一条细线，避免亮色下融为一体 */
-.header {
-    border-bottom: 1px solid var(--border);
+/* ---------- 2. 页头刊头（站点名 + 说明 + 导航，合在一条里） ---------- */
+:root {
+    --band-bg: #16324f;
+    --band-name: #ffffff;
+    --band-tagline: #b7c8d8;
+    --band-link: #f0c14e;
 }
 
-/* ---------- 2. 首页个人信息区 ---------- */
-.home-info {
-    min-height: auto;
-    padding-top: 32px;
-    margin-bottom: 12px;
+[data-theme="dark"] {
+    --band-bg: #14283b;
+    --band-name: #f4f7fa;
+    --band-tagline: #95a8ba;
+    --band-link: #d4b163;
 }
 
-.hero-avatar {
-    width: 88px;
-    height: 88px;
-    border-radius: 50%;
-    display: block;
-    margin: 0;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.14);
+.band {
+    background: var(--band-bg);
+    color: var(--band-tagline);
 }
 
-.home-avatar {
-    margin: 0;
-    line-height: 0;
+.band-in {
+    max-width: calc(var(--main-width) + var(--gap) * 2);
+    margin: 0 auto;
+    padding: 32px var(--gap) 24px;
 }
 
-.home-info .entry-header h1 {
-    font-size: 31px;
+.band-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.band-name {
+    display: inline-block;
+    font-family: Georgia, "Songti SC", "STSong", "SimSun", "宋体", "Source Han Serif SC", "Noto Serif SC", serif;
+    font-size: 29px;
+    font-weight: 700;
+    line-height: 1.3;
     letter-spacing: 0.5px;
-    margin-top: 14px;
+    color: var(--band-name);
+    text-decoration: none;
 }
 
-.home-info .entry-content {
-    font-size: 15px;
-    line-height: 1.8;
-    color: var(--secondary);
+.band-name:hover {
+    color: var(--band-name);
+    opacity: 0.86;
+}
+
+.band-tagline {
+    margin: 7px 0 0;
+    font-size: 14px;
+    line-height: 1.7;
     letter-spacing: 0.2px;
+    color: var(--band-tagline);
 }
 
-.home-info .entry-content p {
-    margin: 8px 0 0;
+/* 深浅色开关挪到刊头右侧 */
+.band-toggle {
+    flex: none;
+    margin-top: 5px;
+    padding: 7px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+    color: var(--band-tagline);
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 8px;
+    transition: color 0.15s ease, border-color 0.15s ease;
 }
 
-.home-info .entry-footer {
-    margin-top: 16px;
+.band-toggle:hover {
+    color: #fff;
+    border-color: rgba(255, 255, 255, 0.42);
 }
 
-.home-info .social-icons a {
-    padding-inline: 0;
-    margin-inline-end: 18px;
-    transition: color 0.15s ease, transform 0.15s ease;
+.band-nav {
+    margin-top: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
 }
 
-.home-info .social-icons a:hover {
-    transform: translateY(-1px);
+.band-nav a {
+    font-size: 14px;
+    letter-spacing: 0.3px;
+    color: var(--band-link);
+    text-decoration: none;
+}
+
+.band-nav a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.band-nav a.active {
+    color: #fff;
+    font-weight: 500;
 }
 
 /* ---------- 3. 文章列表卡片 ---------- */
@@ -217,11 +266,6 @@
 }
 
 /* 有侧栏的页面整体加宽：760 正文 + 22 间距 + 280 侧栏 */
-body:has(.content-grid) {
-    --main-width: 1062px;
-    --nav-width: 1062px;
-}
-
 .content-grid {
     display: grid;
     grid-template-columns: minmax(0, 1fr) 280px;
@@ -237,7 +281,6 @@ body:has(.content-grid) {
     display: flex;
     flex-direction: column;
     gap: 16px;
-    margin-top: 32px;
     position: sticky;
     top: 16px;
 }
@@ -343,7 +386,7 @@ body:has(.content-grid) {
 
 /* 窄屏：侧栏落到列表下方，单列堆叠 */
 @media (max-width: 1100px) {
-    body:has(.content-grid) {
+    :root {
         --main-width: 760px;
         --nav-width: 1024px;
     }
@@ -359,17 +402,16 @@ body:has(.content-grid) {
 
 /* ---------- 6. 窄屏 ---------- */
 @media (max-width: 640px) {
-    .home-info {
-        padding-top: 20px;
+    .band-in {
+        padding: 24px var(--gap) 20px;
     }
 
-    .home-info .entry-header h1 {
-        font-size: 26px;
+    .band-name {
+        font-size: 23px;
     }
 
-    .hero-avatar {
-        width: 72px;
-        height: 72px;
+    .band-tagline {
+        font-size: 13px;
     }
 
     .post-title {

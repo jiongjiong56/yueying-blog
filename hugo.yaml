@@ -42,6 +42,12 @@ params:
   defaultTheme: auto
   disableThemeToggle: false
 
+  # 页头刊头下的一句话说明（显示在站点名下面）
+  tagline: "AI 应用开发工程师，记录 RAG、Agent、NL2SQL 的落地实践"
+
+  # 首页不再单出大 banner，第一条文章按普通样式展示
+  disableSpecial1stPost: true
+
   # 阅读体验
   ShowReadingTime: true
   ShowWordCount: true
@@ -56,22 +62,14 @@ params:
   ShowRssButtonInSectionTermList: false
   ShowFullTextinRSS: true
 
-  # 页脚：只留一个「关于」入口，不占顶部导航
+  # 页脚只留版权与生成信息，「关于」已经在右侧栏
   footer:
     hideCopyright: false
-    text: "[关于](/about/)"
 
   assets:
     disableHLJS: true
     disableFingerprinting: false
-    theme_color: "#2f3540"
-
-  # 首页：头像 + 自我介绍（模板在 layouts/_partials/home_info.html）
-  homeInfoParams:
-    Title: "你好，我是月影"
-    imageUrl: "/avatar.svg"
-    Content: |
-      AI 应用开发工程师。这里记录 RAG、Agent、NL2SQL 落地时踩过的坑，以及那些当时想通了、值得写下来的设计决策。
+    theme_color: "#16324f"
 
   socialIcons: []
 
