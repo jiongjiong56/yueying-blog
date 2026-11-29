@@ -232,3 +232,12 @@
         padding: 8px;
     }
 }
+
+/* 未配置社交图标时，主题仍会输出空容器，去掉它带来的多余留白 */
+.social-icons:empty {
+    display: none;
+}
+
+.entry-footer:empty {
+    margin: 0;
+}
