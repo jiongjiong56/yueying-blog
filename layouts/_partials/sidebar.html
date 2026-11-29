@@ -1,0 +1,35 @@
+{{- /* 右侧栏：关于 / 标签 / 归档 */ -}}
+
+<section class="widget">
+    <h2 class="widget-title">关于</h2>
+    <div class="widget-body">
+        <p>做 AI 应用开发，平时记一些开发中的技术总结、踩坑和工具体验。内容都是自己工作中真碰到的问题和想明白的事，想到哪写到哪，更新不定期。</p>
+        <a class="widget-more" href="{{ "/about/" | relURL }}">更多 →</a>
+    </div>
+</section>
+
+<section class="widget">
+    <h2 class="widget-title">标签</h2>
+    <div class="widget-body tag-cloud">
+        {{- range site.Taxonomies.tags.ByCount }}
+        <a class="tag-pill" href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }}<span class="tag-count">·{{ .Count }}</span></a>
+        {{- end }}
+    </div>
+</section>
+
+<section class="widget">
+    <h2 class="widget-title">归档</h2>
+    <div class="widget-body archive-list">
+        {{- $posts := where site.RegularPages "Type" "in" site.Params.mainSections }}
+        {{- range $posts.GroupByDate "2006" }}
+        {{- $year := .Key }}
+        {{- range .Pages.GroupByDate "January" }}
+        {{- $num := (index .Pages 0).Date.Format "01" }}
+        <a href="{{ "/archives/" | relURL }}#{{ $year }}-{{ .Key }}">
+            <span class="archive-key">{{ $year }}-{{ $num }}</span>
+            <span class="archive-num">{{ len .Pages }} 篇</span>
+        </a>
+        {{- end }}
+        {{- end }}
+    </div>
+</section>

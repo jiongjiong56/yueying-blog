@@ -207,6 +207,156 @@
     border-radius: var(--radius);
 }
 
+/* ---------- 7. 右侧栏（关于 / 标签 / 归档） ---------- */
+:root {
+    --widget-accent: #b08d3f;
+}
+
+[data-theme="dark"] {
+    --widget-accent: #d4b163;
+}
+
+/* 有侧栏的页面整体加宽：760 正文 + 22 间距 + 280 侧栏 */
+body:has(.content-grid) {
+    --main-width: 1062px;
+    --nav-width: 1062px;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 280px;
+    gap: 22px;
+    align-items: start;
+}
+
+.content-col {
+    min-width: 0;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 32px;
+    position: sticky;
+    top: 16px;
+}
+
+.widget {
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+}
+
+.widget-title {
+    position: relative;
+    margin: 0 0 12px;
+    padding-left: 11px;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    line-height: 1.4;
+}
+
+.widget-title::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 3px;
+    height: 15px;
+    border-radius: 2px;
+    background: var(--widget-accent);
+}
+
+.widget-body p {
+    margin: 0 0 10px;
+    font-size: 13.5px;
+    line-height: 1.85;
+    letter-spacing: 0.2px;
+    color: var(--secondary);
+}
+
+.widget-more {
+    font-size: 13px;
+    color: var(--secondary);
+}
+
+.widget-more:hover {
+    color: var(--primary);
+}
+
+/* 标签云 */
+.tag-cloud {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.tag-pill {
+    display: inline-block;
+    padding: 2px 9px;
+    font-size: 12.5px;
+    line-height: 1.6;
+    border-radius: 5px;
+    background: var(--code-bg);
+    color: var(--secondary);
+    border: 1px solid var(--border);
+    transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.tag-pill:hover {
+    color: var(--primary);
+    border-color: var(--secondary);
+}
+
+.tag-count {
+    margin-left: 1px;
+    opacity: 0.55;
+}
+
+/* 归档 */
+.archive-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.archive-list a {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding: 3px 0;
+    font-size: 13.5px;
+    color: var(--secondary);
+}
+
+.archive-list a:hover {
+    color: var(--primary);
+}
+
+.archive-num {
+    font-size: 12.5px;
+    opacity: 0.55;
+}
+
+/* 窄屏：侧栏落到列表下方，单列堆叠 */
+@media (max-width: 1100px) {
+    body:has(.content-grid) {
+        --main-width: 760px;
+        --nav-width: 1024px;
+    }
+
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        position: static;
+    }
+}
+
 /* ---------- 6. 窄屏 ---------- */
 @media (max-width: 640px) {
     .home-info {
