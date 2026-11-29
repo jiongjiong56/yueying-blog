@@ -1,0 +1,119 @@
+# ============================================
+# 月影的技术笔记 · 站点配置
+# ============================================
+
+baseURL: "https://yueying.tech/"
+locale: "zh-cn"
+defaultContentLanguage: "zh"
+title: "月影的技术笔记"
+theme: "PaperMod"
+
+# 中文分词：影响字数统计、阅读时长、摘要截断
+hasCJKLanguage: true
+enableEmoji: true
+enableRobotsTXT: true
+buildDrafts: false
+buildFuture: false
+buildExpired: false
+
+# 文章正文默认进 posts 目录
+mainSections: ["posts"]
+
+pagination:
+  pagerSize: 10
+
+minify:
+  disableXML: true
+  minifyOutput: true
+
+# ---------------- 站点参数 ----------------
+params:
+  env: production
+  title: "月影的技术笔记"
+  description: "AI 应用开发工程师的技术笔记：RAG、Agent、NL2SQL 的落地实践"
+  keywords: [RAG, Agent, NL2SQL, 大模型, 检索增强, 向量检索]
+  author: "月影"
+
+  # 主题：auto 跟随系统，也可强制 light / dark
+  defaultTheme: auto
+  disableThemeToggle: false
+
+  # 阅读体验
+  ShowReadingTime: true
+  ShowWordCount: true
+  ShowToc: true
+  TocOpen: false
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowPostNavLinks: true
+  ShowShareButtons: false
+
+  # RSS
+  ShowRssButtonInSectionTermList: true
+  ShowFullTextinRSS: true
+
+  # 归档页
+  ShowAllPagesInArchive: true
+  ShowPageNums: true
+
+  assets:
+    disableHLJS: true
+    disableFingerprinting: false
+    theme_color: "#2f3540"
+
+  # 首页：头像 + 自我介绍（homeInfoParams 渲染在文章列表之上）
+  homeInfoParams:
+    Title: "你好，我是月影"
+    Content: |
+      <img class="hero-avatar" src="/avatar.svg" alt="月影" width="88" height="88">
+
+      AI 应用开发工程师。这里记录 RAG、Agent、NL2SQL 落地时踩过的坑，以及那些当时想通了、值得写下来的设计决策。
+
+  socialIcons:
+    - name: github
+      url: "https://github.com/"
+      title: GitHub
+    - name: email
+      url: "mailto:"
+      title: 邮箱
+    - name: rss
+      url: "index.xml"
+      title: RSS
+
+# ---------------- 导航 ----------------
+menu:
+  main:
+    - identifier: posts
+      name: 文章
+      url: /posts/
+      weight: 10
+    - identifier: archives
+      name: 归档
+      url: /archives/
+      weight: 20
+    - identifier: tags
+      name: 标签
+      url: /tags/
+      weight: 30
+    - identifier: about
+      name: 关于
+      url: /about/
+      weight: 40
+
+# ---------------- 渲染 ----------------
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+  highlight:
+    noClasses: false
+    codeFences: true
+    guessSyntax: true
+    lineNos: false
+    tabWidth: 4
+
+# ---------------- 输出 ----------------
+outputs:
+  home:
+    - HTML
+    - RSS

@@ -1,0 +1,234 @@
+/* ============================================
+   月影的技术笔记 · 自定义样式
+   作用：把 PaperMod 的英文版式调成中文阅读节奏
+   路径：assets/css/extended/custom.css（主题会自动合并进主样式表）
+   ============================================ */
+
+/* ---------- 1. 版心宽度 ---------- */
+:root {
+    --main-width: 760px;
+}
+
+/* ---------- 2. 首页个人信息区 ---------- */
+.home-info {
+    min-height: auto;
+    padding-top: 32px;
+    margin-bottom: 12px;
+}
+
+.hero-avatar {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    display: block;
+    margin: 0 0 6px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.14);
+}
+
+.home-info .entry-header h1 {
+    font-size: 31px;
+    letter-spacing: 0.5px;
+    margin-top: 18px;
+}
+
+.home-info .entry-content {
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--secondary);
+    letter-spacing: 0.2px;
+}
+
+.home-info .entry-content p {
+    margin: 8px 0 0;
+}
+
+.home-info .entry-footer {
+    margin-top: 16px;
+}
+
+.home-info .social-icons a {
+    padding-inline: 0;
+    margin-inline-end: 18px;
+    transition: color 0.15s ease, transform 0.15s ease;
+}
+
+.home-info .social-icons a:hover {
+    transform: translateY(-1px);
+}
+
+/* ---------- 3. 文章列表卡片 ---------- */
+.post-entry {
+    transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.post-entry:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.09);
+}
+
+.post-entry .entry-header h2 {
+    font-size: 21px;
+    line-height: 1.45;
+    letter-spacing: 0.2px;
+}
+
+.post-entry .entry-content {
+    font-size: 14.5px;
+    line-height: 1.78;
+    letter-spacing: 0.2px;
+    -webkit-line-clamp: 2;
+}
+
+.post-entry .entry-footer {
+    font-size: 13px;
+    letter-spacing: 0.2px;
+}
+
+/* ---------- 4. 文章页排版 ---------- */
+.post-header {
+    padding-top: 12px;
+}
+
+.post-title {
+    font-size: 32px;
+    line-height: 1.38;
+    letter-spacing: 0.3px;
+}
+
+.post-meta {
+    font-size: 13.5px;
+    letter-spacing: 0.2px;
+}
+
+.post-content {
+    font-size: 16.5px;
+    line-height: 1.92;
+    letter-spacing: 0.15px;
+}
+
+.post-content p {
+    margin: 0 0 18px;
+}
+
+.post-content h2 {
+    font-size: 23px;
+    line-height: 1.5;
+    letter-spacing: 0.3px;
+    margin: 46px 0 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+}
+
+.post-content h3 {
+    font-size: 18.5px;
+    margin: 32px 0 10px;
+}
+
+.post-content ul,
+.post-content ol {
+    padding-inline-start: 24px;
+    margin: 0 0 18px;
+}
+
+.post-content li {
+    margin: 7px 0;
+}
+
+.post-content blockquote {
+    border-inline-start: 3px solid var(--secondary);
+    color: var(--secondary);
+    padding-inline-start: 18px;
+    margin: 24px 0;
+}
+
+.post-content code {
+    font-size: 14px;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.post-content pre {
+    font-size: 13.8px;
+    line-height: 1.72;
+    border-radius: var(--radius);
+    padding: 18px 20px;
+}
+
+.post-content pre code {
+    font-size: inherit;
+    padding: 0;
+    background: none;
+}
+
+/* 表格：中文场景下加宽内距、表头分隔 */
+.post-content table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14.5px;
+    line-height: 1.7;
+    margin: 22px 0;
+}
+
+.post-content th,
+.post-content td {
+    padding: 9px 12px;
+    border-bottom: 1px solid var(--border);
+}
+
+.post-content th {
+    font-weight: 700;
+    border-bottom: 2px solid var(--border);
+}
+
+/* ---------- 5. 标签 / 目录 ---------- */
+.post-tags a {
+    font-size: 13px;
+    padding: 4px 13px;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+    line-height: 1.6;
+}
+
+.toc {
+    font-size: 14.5px;
+    border-radius: var(--radius);
+}
+
+/* ---------- 6. 窄屏 ---------- */
+@media (max-width: 640px) {
+    .home-info {
+        padding-top: 20px;
+    }
+
+    .home-info .entry-header h1 {
+        font-size: 26px;
+    }
+
+    .hero-avatar {
+        width: 72px;
+        height: 72px;
+    }
+
+    .post-title {
+        font-size: 25px;
+    }
+
+    .post-content {
+        font-size: 16px;
+        line-height: 1.9;
+    }
+
+    .post-content h2 {
+        font-size: 20px;
+        margin-top: 38px;
+    }
+
+    .post-content table {
+        font-size: 13.5px;
+    }
+
+    .post-content th,
+    .post-content td {
+        padding: 8px;
+    }
+}

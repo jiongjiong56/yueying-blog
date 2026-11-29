@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 176" width="176" height="176">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#343a45"/>
+      <stop offset="1" stop-color="#5b6472"/>
+    </linearGradient>
+  </defs>
+  <circle cx="88" cy="88" r="88" fill="url(#g)"/>
+  <text x="88" y="114" text-anchor="middle" font-family="Georgia, 'Songti SC', STSong, serif" font-size="78" fill="#ffffff">月</text>
+</svg>
