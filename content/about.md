@@ -25,6 +25,3 @@ Python / FastAPI / LangGraph / Milvus / Qdrant / Elasticsearch / Neo4j / Docker
 ## 联系
 
 - GitHub：[jiongjiong56](https://github.com/jiongjiong56)
-- 邮箱：[待填]
-
-> 这个页面还有一处待填：邮箱。改 `content/about.md` 即可。

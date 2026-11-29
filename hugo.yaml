@@ -73,9 +73,6 @@ params:
     - name: github
       url: "https://github.com/jiongjiong56"
       title: GitHub
-    - name: email
-      url: "mailto:"
-      title: 邮箱
     - name: rss
       url: "index.xml"
       title: RSS
