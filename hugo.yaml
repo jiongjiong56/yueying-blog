@@ -70,9 +70,6 @@ params:
       AI 应用开发工程师。这里记录 RAG、Agent、NL2SQL 落地时踩过的坑，以及那些当时想通了、值得写下来的设计决策。
 
   socialIcons:
-    - name: github
-      url: "https://github.com/jiongjiong56"
-      title: GitHub
     - name: rss
       url: "index.xml"
       title: RSS
