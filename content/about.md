@@ -21,7 +21,3 @@ comments: false
 ## 技术栈
 
 Python / FastAPI / LangGraph / Milvus / Qdrant / Elasticsearch / Neo4j / Docker
-
-## 联系
-
-- GitHub：[jiongjiong56](https://github.com/jiongjiong56)
