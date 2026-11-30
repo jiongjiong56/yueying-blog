@@ -48,9 +48,9 @@ params:
   # 首页不再单出大 banner，第一条文章按普通样式展示
   disableSpecial1stPost: true
 
-  # 阅读体验
-  ShowReadingTime: true
-  ShowWordCount: true
+  # 阅读体验（阅读时长/字数不显示：卡片上已经有日期和标签，再挂两个估算数字太吵）
+  ShowReadingTime: false
+  ShowWordCount: false
   ShowToc: true
   TocOpen: false
   ShowBreadCrumbs: false
