@@ -323,10 +323,25 @@
 }
 
 .about-card h3 {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 4px 12px;
     margin: 0 0 8px;
     font-size: 17px;
     letter-spacing: 0.2px;
     line-height: 1.5;
+}
+
+/* 卡片标题右侧的时间段，和简历里的排法一致：标题靠左、时间靠右、灰色 */
+.about-time {
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0.3px;
+    color: var(--secondary);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
 }
 
 .about-card .about-problem {
