@@ -1,7 +1,7 @@
 ---
 title: "RRF 融合的权重不是平均分：1.0/1.0/0.5/0.7 是怎么定的"
-date: 2025-04-20T21:00:00+08:00
-aliases: ["/posts/2026-10-11-rrf-weights/"]
+date: 2025-07-20T21:00:00+08:00
+aliases: ["/posts/2026-10-11-rrf-weights/", "/posts/2025-04-20-rrf-weights/"]
 draft: false
 tags: ["RAG", "RRF", "检索"]
 categories: ["检索"]
