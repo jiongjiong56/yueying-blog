@@ -1,6 +1,7 @@
 ---
 title: "流式输出不是把答案切碎推出去：我们为什么用了伪流式"
 date: 2025-09-14T21:00:00+08:00
+aliases: ["/posts/2026-09-27-pseudo-streaming/"]
 draft: false
 tags: ["工程", "SSE", "FastAPI"]
 categories: ["工程"]

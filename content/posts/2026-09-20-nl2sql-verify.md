@@ -1,6 +1,7 @@
 ---
 title: "让 LLM 从 SQL 反推问题：NL2SQL 的语义校验"
 date: 2026-09-20T21:00:00+08:00
+aliases: ["/posts/2026-10-25-nl2sql-verify/"]
 draft: false
 tags: ["NL2SQL", "Text2SQL", "校验"]
 categories: ["NL2SQL"]

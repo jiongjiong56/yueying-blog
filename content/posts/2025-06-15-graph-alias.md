@@ -1,6 +1,7 @@
 ---
 title: "让口语化商品名对齐到图谱节点"
 date: 2025-06-15T21:00:00+08:00
+aliases: ["/posts/2026-11-08-graph-alias/"]
 draft: false
 tags: ["知识图谱", "实体对齐", "RAG"]
 categories: ["图谱"]

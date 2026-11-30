@@ -1,6 +1,7 @@
 ---
 title: "四路召回之后，什么时候应该拒答"
 date: 2025-08-17T21:00:00+08:00
+aliases: ["/posts/2026-11-22-cliff-detection/"]
 draft: false
 tags: ["RAG", "检索", "Rerank", "拒答"]
 categories: ["检索"]
