@@ -1,5 +1,7 @@
 {{- /* 右侧栏：关于 / 标签 / 归档 */ -}}
 
+{{- /* 关于页自己就是「关于」，侧栏不再重复这一张卡 */ -}}
+{{- if ne .RelPermalink "/about/" }}
 <section class="widget">
     <h2 class="widget-title">关于</h2>
     <div class="widget-body">
@@ -7,6 +9,7 @@
         <a class="widget-more" href="{{ "/about/" | relURL }}">更多 →</a>
     </div>
 </section>
+{{- end }}
 
 <section class="widget">
     <h2 class="widget-title">标签</h2>

@@ -262,6 +262,48 @@
     border-radius: var(--radius);
 }
 
+/* ---------- 6. 关于页：项目卡片 ---------- */
+.about-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 22px 0 8px;
+}
+
+.about-card {
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 22px 6px;
+}
+
+.about-card h3 {
+    margin: 0 0 8px;
+    font-size: 17px;
+    letter-spacing: 0.2px;
+    line-height: 1.5;
+}
+
+.about-card .about-problem {
+    margin: 0 0 12px;
+    padding-left: 11px;
+    border-left: 2px solid var(--widget-accent);
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--secondary);
+}
+
+.about-card ul {
+    margin: 0 0 12px;
+    padding-inline-start: 20px;
+}
+
+.about-card li {
+    margin: 0 0 8px;
+    font-size: 15px;
+    line-height: 1.85;
+}
+
 /* ---------- 7. 右侧栏（关于 / 标签 / 归档） ---------- */
 :root {
     --widget-accent: #b08d3f;
