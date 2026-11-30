@@ -1,6 +1,6 @@
 ---
 title: "四路召回里，HyDE 和联网搜索什么时候真的有用"
-date: 2026-10-18T21:00:00+08:00
+date: 2025-05-18T21:00:00+08:00
 draft: false
 tags: ["RAG", "检索", "HyDE", "MCP"]
 categories: ["检索"]
