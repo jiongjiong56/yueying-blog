@@ -1,7 +1,7 @@
 ---
 title: "语义缺失不是缺文本：加图谱这一路解决什么"
-date: 2025-06-15T21:00:00+08:00
-aliases: ["/posts/2026-11-08-graph-alias/"]
+date: 2025-06-19T21:00:00+08:00
+aliases: ["/posts/2026-11-08-graph-alias/", "/posts/2025-06-15-graph-alias/"]
 draft: false
 tags: ["知识图谱", "实体对齐", "RAG"]
 categories: ["图谱"]

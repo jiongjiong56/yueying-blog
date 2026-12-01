@@ -1,6 +1,7 @@
 ---
 title: "库里的答案不够用：用 MCP 接联网搜索"
-date: 2025-05-18T21:00:00+08:00
+date: 2025-05-08T21:00:00+08:00
+aliases: ["/posts/2025-05-18-mcp-web-search/"]
 draft: false
 tags: ["RAG", "检索", "MCP", "工程"]
 categories: ["检索"]

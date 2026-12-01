@@ -24,7 +24,7 @@ taxonomies:
   tag: tags
 
 pagination:
-  pagerSize: 13
+  pagerSize: 19
 
 minify:
   disableXML: true

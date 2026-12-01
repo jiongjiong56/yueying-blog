@@ -1,7 +1,7 @@
 ---
 title: "切片不设上限，检索就会被一段废话占满"
-date: 2025-03-23T21:00:00+08:00
-aliases: ["/posts/2026-10-04-chunk-params/"]
+date: 2025-03-11T21:00:00+08:00
+aliases: ["/posts/2026-10-04-chunk-params/", "/posts/2025-03-23-chunk-params/"]
 draft: false
 tags: ["RAG", "切分", "检索"]
 categories: ["检索"]

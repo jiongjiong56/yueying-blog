@@ -1,6 +1,7 @@
 ---
 title: "IQ2_M、IQ3_M、Q4_K_M 差在哪：先算显存，再谈质量"
-date: 2025-10-19T21:00:00+08:00
+date: 2025-10-14T21:00:00+08:00
+aliases: ["/posts/2025-10-19-quant-choice/"]
 draft: false
 tags: ["本地模型", "量化", "llama.cpp"]
 categories: ["工程"]

@@ -1,7 +1,7 @@
 ---
 title: "流式输出不是把答案切碎推出去：SSE 为什么要拆成两个请求"
-date: 2025-09-14T21:00:00+08:00
-aliases: ["/posts/2026-09-27-pseudo-streaming/", "/posts/2025-09-14-pseudo-streaming/"]
+date: 2025-09-21T21:00:00+08:00
+aliases: ["/posts/2026-09-27-pseudo-streaming/", "/posts/2025-09-14-pseudo-streaming/", "/posts/2025-09-14-sse-streaming/"]
 draft: false
 tags: ["SSE", "FastAPI", "LangGraph", "工程"]
 categories: ["工程"]

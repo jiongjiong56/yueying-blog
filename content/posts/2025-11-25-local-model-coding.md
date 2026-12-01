@@ -1,6 +1,7 @@
 ---
 title: "本地模型接进编程助手：能干什么，不能干什么"
-date: 2025-11-16T21:00:00+08:00
+date: 2025-11-25T21:00:00+08:00
+aliases: ["/posts/2025-11-16-local-model-coding/"]
 draft: false
 tags: ["工具体验", "本地模型", "AI编程"]
 categories: ["工程"]

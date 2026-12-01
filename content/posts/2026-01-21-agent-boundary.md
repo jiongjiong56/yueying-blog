@@ -1,7 +1,7 @@
 ---
 title: "理解归模型，执行归代码：客服 Agent 的确定性边界"
-date: 2026-01-18T21:00:00+08:00
-aliases: ["/posts/2026-11-01-agent-boundary/"]
+date: 2026-01-21T21:00:00+08:00
+aliases: ["/posts/2026-11-01-agent-boundary/", "/posts/2026-01-18-agent-boundary/"]
 draft: false
 tags: ["Agent", "工程化", "客服"]
 categories: ["Agent"]
